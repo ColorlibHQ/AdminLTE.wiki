@@ -1,5 +1,7 @@
 Welcome to the AdminLTE wiki!
 
+**This is an outdated documentation. Please visit [Almsaeed Studio](https://almsaeedstudio.com) for the most recent documentation.**
+
 Quick Start
 ------------
 
