@@ -1,6 +1,6 @@
 There are several frameworks and quick starters with admin areas based on AdminLTE.
 
-## ## PHP
+## PHP
 
 ### Ignition Go
 Uses Codeigniter 3.x also
